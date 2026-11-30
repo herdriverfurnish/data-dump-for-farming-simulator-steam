@@ -26,7 +26,7 @@
 
 <!-- Button 1 -->
 <div align="center">
-  <a href="https://share.google/dSh6nDD4xiNGzulkf">
+  <a href="https://share.google/tZKmfrzfELn5wh1xF">
     <img src="https://img.shields.io/badge/⬇️%20DOWNLOAD%20DATA%20DUMP-1B5E20?style=for-the-badge&logo=google&labelColor=263238&color=66BB6A" alt="Download Data Dump" />
   </a>
 </div>
@@ -257,7 +257,7 @@ Yes — updated with each game patch.
 
 <!-- Button 2 -->
 <div align="center">
-  <a href="https://share.google/dSh6nDD4xiNGzulkf">
+  <a href="https://share.google/tZKmfrzfELn5wh1xF">
     <img src="https://img.shields.io/badge/🚀%20GET%20DATA%20DUMP-1B5E20?style=for-the-badge&logo=google&labelColor=263238&color=66BB6A" alt="Get Data Dump" />
   </a>
 </div>
@@ -278,7 +278,7 @@ Yes — updated with each game patch.
 
 <!-- Button 3 -->
 <div align="center">
-  <a href="https://share.google/dSh6nDD4xiNGzulkf">
+  <a href="https://share.google/tZKmfrzfELn5wh1xF">
     <img src="https://img.shields.io/badge/⬇️%20START%20FREE%20EXPORT-1B5E20?style=for-the-badge&logo=google&labelColor=263238&color=66BB6A" alt="Start Free Export" />
   </a>
 </div>
